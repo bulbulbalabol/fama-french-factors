@@ -147,10 +147,3 @@ scipy
 4. Connect sentiment alpha from earnings NLP project as a candidate 4th factor
 
 ---
-
-## Resume bullet
-
-> "Implemented Fama-French 3-factor time-series and cross-sectional regressions on
-> 80 S&P 500 stocks across 8 sectors (2018–2024); identified sector-level factor exposures,
-> documented value premium collapse in growth-dominated regime, and isolated statistically
-> significant stock-specific alpha for NVDA (+34%), LLY (+26%), and TSLA (+41%)."
